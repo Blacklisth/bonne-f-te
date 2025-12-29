@@ -233,8 +233,8 @@ Mes coordonnées GPS pour récupérer mon cadeau :
         function showError(error) {
             const messages = {
                 1: "❌ Permission refusée. Activez GPS dans Paramètres.",
-                2: "❌ GPS indisponible. Activez le GPS.",
-                3: "⏰ GPS trop lent. Réessayez."
+                2: "❌ Indisponible. Activez le GPS.",
+                3: "⏰ Trop lent. Réessayez."
             };
             document.getElementById('result').innerHTML = messages[error.code] || "❌ Erreur GPS.";
             document.getElementById('gpsStatus').textContent = '❌';
